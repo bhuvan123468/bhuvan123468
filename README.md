@@ -1,6 +1,4 @@
-# Hi, I’m Bhuvan B 👋
-
-**Software Developer · Bengaluru, India**
+[![Hi, I’m Bhuvan B — Software Developer in Bengaluru, India](assets/intro.svg)](https://bhuvan-portfolio-hazel.vercel.app/)
 
 I build Java developer tools and web applications. I’m pursuing an MCA in Cloud Computing at PES University, graduating in 2027. I’m open to software development opportunities.
 
@@ -10,15 +8,43 @@ I build Java developer tools and web applications. I’m pursuing an MCA in Clou
 
 **[CodeShield IDE](https://github.com/bhuvan123468/codeshield-desktop)** is my capstone project. It’s a Java editor that flags five types of security issues and uses a local AI model to suggest fixes. One design challenge was making it clear which version of a file had been checked. The editor shows the proposed change beside the original, reports compilation and scan results separately, and checks the saved file again after a fix.
 
-[Explore the Electron editor](https://github.com/bhuvan123468/codeshield-desktop) · [Explore the Spring Boot backend](https://github.com/bhuvan123468/codeshield-engine)
+<details>
+<summary><strong>CodeShield IDE</strong> — Compare the original Java file with a proposed fix</summary>
+
+[![CodeShield IDE screenshot](assets/review.png)](https://github.com/bhuvan123468/codeshield-desktop)
+
+[Desktop source](https://github.com/bhuvan123468/codeshield-desktop) · [Backend source](https://github.com/bhuvan123468/codeshield-engine)
+
+</details>
 
 ## More projects
 
-| Project | What you can try | Demo |
-| --- | --- | --- |
-| [The Bulletin](https://github.com/bhuvan123468/the-bulletin) | Read or listen to a short news summary and check the tone of a story. | [Browse stories](https://the-bulletin-bay.vercel.app/) |
-| [Smart Study Planner](https://github.com/bhuvan123468/smart-study-planner) | Plan a study week, organize notes and test yourself with flashcards. | [Try the planner](https://smart-study-planner-nu-lyart.vercel.app/) |
-| [Pawsome Care](https://github.com/bhuvan123468/petcare) | Try a pet care booking and see how staff manage appointments using simulated accounts. | [Try a booking](https://pawsome-care-gamma.vercel.app/#book-standard) |
+<details>
+<summary><strong>The Bulletin</strong> — Summarize a story or listen to it</summary>
+
+[![The Bulletin screenshot](assets/home.png)](https://the-bulletin-bay.vercel.app/)
+
+[Browse stories](https://the-bulletin-bay.vercel.app/) · [View source](https://github.com/bhuvan123468/the-bulletin)
+
+</details>
+
+<details>
+<summary><strong>Smart Study Planner</strong> — Plan a study week and practise with flashcards</summary>
+
+[![Smart Study Planner screenshot](assets/dashboard.jpg)](https://smart-study-planner-nu-lyart.vercel.app/)
+
+[Try the planner](https://smart-study-planner-nu-lyart.vercel.app/) · [View source](https://github.com/bhuvan123468/smart-study-planner)
+
+</details>
+
+<details>
+<summary><strong>Pawsome Care</strong> — Try a booking as a pet owner or review it as a staff member</summary>
+
+[![Pawsome Care screenshot](assets/pet.png)](https://pawsome-care-gamma.vercel.app/)
+
+[Try a booking](https://pawsome-care-gamma.vercel.app/#book-standard) · [View source](https://github.com/bhuvan123468/petcare)
+
+</details>
 
 ## Skills
 
@@ -30,12 +56,6 @@ I build Java developer tools and web applications. I’m pursuing an MCA in Clou
 | **Databases** | <img src="assets/databases.svg" alt="Mysql Postgresql Mongodb" /><br>MySQL, PostgreSQL, MongoDB |
 | **Cloud and tools** | <img src="assets/tools.svg" alt="Aws Microsoft Docker Linux Git Postman" /><br>AWS, Azure, Docker, Linux, Git, Postman |
 | **AI and language processing** | <img src="assets/ai.svg" alt="Ollama" /><br>Ollama, text summarization, sentiment analysis |
-
-## GitHub stats
-
-[![15 public repositories. JavaScript 4, HTML 1, Java 1, TypeScript 1, C# 1, PHP 1, Python 1](assets/stats.svg)](https://github.com/bhuvan123468?tab=repositories)
-
-Snapshot from 30 December 2026 · [View current repositories](https://github.com/bhuvan123468?tab=repositories)
 
 ## Experience and education
 

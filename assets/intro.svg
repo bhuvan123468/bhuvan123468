@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210" role="img" aria-labelledby="title">
+  <title id="title">Hi, I’m Bhuvan B. Software developer in Bengaluru, India.</title>
+  <style>
+    .trace {stroke-dasharray:1;stroke-dashoffset:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .trace {animation:draw 1.6s ease-out both}
+      .cursor {animation:blink .8s steps(2,end) 5}
+      .branch {animation:draw 1s .65s ease-out both}
+    }
+    @keyframes draw {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes blink {50%{opacity:0}}
+  </style>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="#394c68"/></pattern>
+  </defs>
+  <rect width="960" height="210" rx="20" fill="#101b30"/>
+  <rect x="580" y="12" width="365" height="185" fill="url(#grid)"/>
+  <text x="42" y="91" font-family="Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#f8fafc">Hi, I’m Bhuvan B</text>
+  <path class="cursor" stroke="#75e5c1" stroke-width="6" d="M488 96h31"/>
+  <text x="45" y="147" fill="#abcaff" font-size="23" font-family="monospace">Software Developer · Bengaluru, India</text>
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path class="trace" pathLength="1" d="M615 144H898" stroke="#8faeff"/>
+    <path class="trace branch" pathLength="1" d="M661 144C707 144 684 56 734 56H803C851 56 828 144 873 144" stroke="#75e5c1"/>
+  </g>
+  <g fill="#101b30" stroke-width="5" stroke="#8faeff">
+    <circle cx="615" cy="144" r="9"/><circle cx="661" cy="144" r="9"/><circle cx="771" cy="144" r="9"/><circle cx="898" cy="144" r="9"/>
+    <circle cx="734" cy="56" r="9" stroke="#75e5c1"/><circle cx="803" cy="56" r="9" stroke="#75e5c1"/>
+  </g>
+</svg>
