@@ -22,13 +22,23 @@ I build Java developer tools and web applications. I’m pursuing an MCA in Clou
 
 ## Skills
 
-- **Languages** — Java, Python, JavaScript, TypeScript, C, PHP
-- **Frontend** — React, Next.js, HTML, CSS
-- **Backend** — Spring Boot, JSP, JavaBeans, Hibernate, Node.js, Express, REST APIs
-- **Databases** — MySQL, PostgreSQL, MongoDB
-- **Cloud and tools** — AWS, Azure, Docker, Linux, Git, Postman
-- **AI and language processing** — Ollama, text summarization, sentiment analysis
+| Area | Technologies |
+| --- | --- |
+| **Languages** | <img src="assets/languages.svg" alt="Java Python Javascript Typescript C Php" /><br>Java, Python, JavaScript, TypeScript, C, PHP |
+| **Frontend** | <img src="assets/frontend.svg" alt="React Nextdotjs Html5 Css" /><br>React, Next.js, HTML, CSS |
+| **Backend** | <img src="assets/backend.svg" alt="Springboot Nodedotjs Express Java" /><br>Spring Boot, JSP, JavaBeans, Hibernate, Node.js, Express, REST APIs |
+| **Databases** | <img src="assets/databases.svg" alt="Mysql Postgresql Mongodb" /><br>MySQL, PostgreSQL, MongoDB |
+| **Cloud and tools** | <img src="assets/tools.svg" alt="Aws Microsoft Docker Linux Git Postman" /><br>AWS, Azure, Docker, Linux, Git, Postman |
+| **AI and language processing** | <img src="assets/ai.svg" alt="Ollama" /><br>Ollama, text summarization, sentiment analysis |
+
+## GitHub stats
+
+[![15 public repositories. JavaScript 4, HTML 1, Java 1, TypeScript 1, C# 1, PHP 1, Python 1](assets/stats.svg)](https://github.com/bhuvan123468?tab=repositories)
+
+Snapshot from 30 December 2026 · [View current repositories](https://github.com/bhuvan123468?tab=repositories)
 
 ## Experience and education
 
 I spent six weeks as a **Software Development Intern at Dyashin TechnoSoft** in 2024, building React components and connecting them to Spring Boot APIs. I completed my BCA at Surana College in 2025 before starting my MCA at PES University.
+
+<sub>Icons by [Simple Icons](https://simpleicons.org/) and [Font Awesome](https://fontawesome.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), recolored for this profile.</sub>
